@@ -133,9 +133,28 @@ export function LanguageToggle() {
     languageRef.current = stored;
     setLanguage(stored);
     translatePage(stored);
-    const observer = new MutationObserver(() => translatePage(languageRef.current));
+    let scheduled = false;
+    let frame = 0;
+    const observer = new MutationObserver(mutations => {
+      if (scheduled) return;
+      const hasVisibleAdditions = mutations.some(mutation => [...mutation.addedNodes].some(node => {
+        if (node.nodeType === 3) return Boolean(node.textContent?.trim());
+        return node.nodeType === 1 && !(node as Element).closest('[data-language-toggle]');
+      }));
+      if (!hasVisibleAdditions) return;
+      scheduled = true;
+      frame = window.requestAnimationFrame(() => {
+        scheduled = false;
+        observer.disconnect();
+        translatePage(languageRef.current);
+        observer.observe(document.body, {childList: true, subtree: true});
+      });
+    });
     observer.observe(document.body, {childList: true, subtree: true});
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      if (frame) window.cancelAnimationFrame(frame);
+    };
   }, []);
   function choose(next: Language) {
     languageRef.current = next;
