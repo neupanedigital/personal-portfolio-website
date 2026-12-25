@@ -1,4 +1,4 @@
-# Neupane Digital Service
+# Neupane Digital Solution
 
 This repository root contains the complete Next.js website for Vercel, including its pages, styling, articles, assets and FormSubmit enquiry integration.
 

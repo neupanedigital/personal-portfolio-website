@@ -35,5 +35,5 @@ export async function handleEnquiry(request:Request,env:DeliveryEnv){
  const formUrl=new URL('/contact',env.FORM_SITE_URL||request.url).href;
  // This only validates and prepares delivery. No success is reported until
  // FormSubmit accepts the subsequent browser request.
- return reply(200,{delivery:{endpoint:`https://formsubmit.co/ajax/${encodeURIComponent(env.CONTACT_TO_EMAIL!)}`,payload:{name:data.name,email:data.email,business:data.business||'Not provided',website:data.website||'Not provided',service:data.service||'Not sure yet',message:data.message,_subject:'New enquiry — Neupane Digital Service',_template:'table',_replyto:data.email,_honey:'',_captcha:'false',source:formUrl,appointment_status:'Consultation request only — not a confirmed appointment'}}});
+ return reply(200,{delivery:{endpoint:`https://formsubmit.co/ajax/${encodeURIComponent(env.CONTACT_TO_EMAIL!)}`,payload:{name:data.name,email:data.email,business:data.business||'Not provided',website:data.website||'Not provided',service:data.service||'Not sure yet',message:data.message,_subject:'New enquiry — Neupane Digital Solution',_template:'table',_replyto:data.email,_honey:'',_captcha:'false',source:formUrl,appointment_status:'Consultation request only — not a confirmed appointment'}}});
 }
