@@ -68,7 +68,7 @@ That depends on your starting point, the work involved, and how you define a use
 
 ## Take the next step
 
-If you’re looking for a digital marketing expert in Nepal, start with a conversation about your actual business challenges. Neupane Digital Solution offers AI-supported digital marketing for small and medium businesses and Daraz sellers. [Get in touch](https://www.neupaneb.com.np/contact) to discuss where your customers are getting stuck and what a practical next step could look like.`},
+If you’re looking for a digital marketing expert in Nepal, start with a conversation about your actual business challenges. Neupane Digital Solution offers [AI-supported digital marketing](https://www.neupaneb.com.np/services) for small and medium businesses and Daraz sellers. [Get in touch](https://www.neupaneb.com.np/contact) to discuss where your customers are getting stuck and what a practical next step could look like.`},
  {slug:'how-small-businesses-can-use-ai',title:'How Small Businesses Can Use AI to Improve Their Marketing',category:'AI Marketing',excerpt:'Start with a real business problem, choose one useful workflow, and keep human judgment in the loop.',symbol:'✳',body:`AI can make parts of marketing easier, but it does not replace understanding your customers. For a small business, the most useful starting point is often a repetitive task that takes time away from serving people: drafting a first version of an email, organizing common questions, or turning your own notes into a content outline.
 
 The aim is to spend less time facing a blank page and more time making good decisions. Start small enough that you can review every output and see whether the workflow actually helps.
