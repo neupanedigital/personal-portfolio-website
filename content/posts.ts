@@ -1,5 +1,74 @@
 // Editable starter articles. Add a record with a unique slug to publish another post.
 export const posts = [
+ {slug:'choose-top-digital-marketing-expert-nepal',title:'How to Choose a Top Digital Marketing Expert in Nepal for Your Business',category:'Digital Marketing',excerpt:'A practical guide for Nepalese business owners and Daraz sellers to choose marketing help that fits their customers and goals.',symbol:'◎',author:'Business Neupane Digital Marketing Expert',publishedAt:'2026-12-27',body:`Growing a business online can feel confusing. You may have a website, a Facebook page, or a Daraz store, yet still struggle to reach the right people and turn interest into sales.
+
+If you’re searching for a *top digital marketing expert in Nepal*, the most useful question is not “Who promises the fastest growth?” It’s “Who understands my customers, my budget, and what needs to improve first?” This guide will help small and medium business owners and Daraz sellers make that decision.
+
+## Start with the business problem
+
+“More marketing” is a broad goal. Before hiring someone, identify where customers are getting stuck.
+
+- Are people finding your business?
+- Do visitors understand what you sell and why it suits them?
+- Are enquiries going unanswered or taking too long to follow up?
+- Are Daraz shoppers viewing your products but choosing another listing?
+- Do you know which marketing activities lead to worthwhile enquiries or orders?
+
+You do not need perfect data to begin. A few examples from recent customer conversations, enquiries, or product questions can reveal useful patterns.
+
+## What should a digital marketing expert help you do?
+
+### Make your offer easier to understand
+
+Clear product descriptions, service pages, and calls to action help customers decide what to do next. For example, a service business might explain who a consultation is for, what it covers, and how to request one.
+
+### Reach customers with relevant content
+
+Useful content answers questions people already have. A local business might explain how to choose between two services. A Daraz seller might improve a product listing by clarifying its features, dimensions, compatibility, and delivery details.
+
+### Improve the path from interest to sale
+
+Marketing does not end when someone clicks an ad or opens a listing. The page they land on, the information they see, and the response they receive all matter. An expert should look at that full journey.
+
+### Use AI with human review
+
+AI can help organize ideas, draft content, and speed up repetitive work. It still needs accurate business information and careful review. Product claims, prices, policies, and customer-facing messages should be checked by a person before publication.
+
+## Questions to ask before working together
+
+A useful first conversation should make your next steps clearer. Consider asking:
+
+1. What would you review before recommending a marketing plan?
+2. How would you decide which channel deserves attention first?
+3. What information would you need from my business?
+4. How would you measure whether the work is helping?
+5. Which tasks would I need to approve or manage myself?
+
+Be cautious of anyone who promises a specific sales result before learning about your offer, customers, and current marketing.
+
+## A practical example for Daraz sellers
+
+Suppose your product receives views but few orders. Running more ads may bring more visitors, but it may not solve the problem. First, review the listing: Does the main image clearly show the product? Are the title and description accurate? Can shoppers find the size, specifications, and other details they need? Are common questions answered?
+
+Those checks can help you identify what to improve before increasing promotion.
+
+## Frequently asked questions
+
+### Do small businesses need to use every marketing channel?
+
+No. Choose channels based on where your customers look for information and what your business can maintain well. A focused, consistent effort is often easier to learn from than several unfinished campaigns.
+
+### Can AI run my marketing on its own?
+
+AI can support marketing tasks, but it cannot verify every business fact or understand every customer situation on its own. Use it to assist your work, then review the output.
+
+### How soon should I expect results?
+
+That depends on your starting point, the work involved, and how you define a useful result. Ask for clear priorities and a way to review progress instead of relying on a guaranteed timeline.
+
+## Take the next step
+
+If you’re looking for a digital marketing expert in Nepal, start with a conversation about your actual business challenges. Neupane Digital Solution offers AI-supported digital marketing for small and medium businesses and Daraz sellers. [Get in touch](https://www.neupaneb.com.np/contact) to discuss where your customers are getting stuck and what a practical next step could look like.`},
  {slug:'how-small-businesses-can-use-ai',title:'How Small Businesses Can Use AI to Improve Their Marketing',category:'AI Marketing',excerpt:'Start with a real business problem, choose one useful workflow, and keep human judgment in the loop.',symbol:'✳',body:`AI can make parts of marketing easier, but it does not replace understanding your customers. For a small business, the most useful starting point is often a repetitive task that takes time away from serving people: drafting a first version of an email, organizing common questions, or turning your own notes into a content outline.
 
 The aim is to spend less time facing a blank page and more time making good decisions. Start small enough that you can review every output and see whether the workflow actually helps.
